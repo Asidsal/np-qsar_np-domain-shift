@@ -1,0 +1,4 @@
+Target,Fingerprint,COCONUT_Median_Tan,COCONUT_N,NPScore_Median_Tan,NPScore_N,MannWhitney_p,Equidistant
+AChE,MACCS,0.6965,214,0.7554,198,0.0,False
+5-LOX,MACCS,0.7436,119,0.7111,282,0.0301,False
+COX-2,MACCS,0.6667,115,0.6871,56,0.4294,True

@@ -1,0 +1,30 @@
+# Requirements for:
+# Structural and Activity Distribution Shifts Contribute Distinctly to
+# QSAR Generalization Failure in Natural Product Chemical Space
+#
+# Version constraints below specify minimum compatible versions.
+# They are not exact environment pins.
+# Install with: pip install -r requirements.txt
+
+# Core cheminformatics
+rdkit>=2023.9.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+torch>=2.0.0
+
+# Statistical analysis (Notebooks 03 and 04)
+scipy>=1.9.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+umap-learn>=0.5.3
+
+# Explainability
+shap>=0.42.0

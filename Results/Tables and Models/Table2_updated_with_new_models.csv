@@ -1,0 +1,19 @@
+Target,Model,Source,Random,Scaffold,NP Holdout
+5-LOX,FFNN,manuscript,0.576,0.399,0.223
+5-LOX,GradientBoosting,new,0.5339,0.21,0.1578
+5-LOX,RandomForest,manuscript,0.582,0.522,0.371
+5-LOX,SGD_Logistic,new,0.4683,0.1619,0.3078
+5-LOX,SVM,manuscript,0.555,0.471,0.145
+5-LOX,XGBoost,manuscript,0.551,0.533,0.143
+AChE,FFNN,manuscript,0.561,0.469,0.319
+AChE,GradientBoosting,new,0.539,0.3709,0.1787
+AChE,RandomForest,manuscript,0.606,0.544,0.213
+AChE,SGD_Logistic,new,0.6028,0.3394,0.2171
+AChE,SVM,manuscript,0.573,0.461,0.107
+AChE,XGBoost,manuscript,0.533,0.401,0.129
+COX-2,FFNN,manuscript,0.511,0.382,0.131
+COX-2,GradientBoosting,new,0.5107,0.0701,0.4314
+COX-2,RandomForest,manuscript,0.579,0.411,0.292
+COX-2,SGD_Logistic,new,0.5126,-0.0039,0.2638
+COX-2,SVM,manuscript,0.531,0.283,0.155
+COX-2,XGBoost,manuscript,0.554,0.323,0.284

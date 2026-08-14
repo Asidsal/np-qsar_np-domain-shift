@@ -1,0 +1,19 @@
+Target,Group,Thresh_0.3,Thresh_0.5,Thresh_0.7
+5-LOX,Below-thresh (<0.3),31.0,,
+5-LOX,Below-thresh (<0.5),,35.0,
+5-LOX,Below-thresh (<0.7),,,95.0
+5-LOX,NP-score (>=0.3),370.0,,
+5-LOX,NP-score (>=0.5),,366.0,
+5-LOX,NP-score (>=0.7),,,306.0
+AChE,Below-thresh (<0.3),74.0,,
+AChE,Below-thresh (<0.5),,81.0,
+AChE,Below-thresh (<0.7),,,148.0
+AChE,NP-score (>=0.3),338.0,,
+AChE,NP-score (>=0.5),,331.0,
+AChE,NP-score (>=0.7),,,264.0
+COX-2,Below-thresh (<0.3),58.0,,
+COX-2,Below-thresh (<0.5),,60.0,
+COX-2,Below-thresh (<0.7),,,77.0
+COX-2,NP-score (>=0.3),113.0,,
+COX-2,NP-score (>=0.5),,111.0,
+COX-2,NP-score (>=0.7),,,94.0

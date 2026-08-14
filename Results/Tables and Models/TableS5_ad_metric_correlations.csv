@@ -1,0 +1,13 @@
+Target,AD_Metric,Spearman_r,P_value,Significant
+AChE,Max Tanimoto (Morgan),0.1962,6.1e-05,True
+AChE,Mean k-NN Tan (k=5),0.1955,6.5e-05,True
+AChE,Leverage (neg),0.2575,0.0,True
+AChE,RF Variance (neg),0.2025,3.5e-05,True
+5-LOX,Max Tanimoto (Morgan),0.0422,0.399565,False
+5-LOX,Mean k-NN Tan (k=5),0.0675,0.177353,False
+5-LOX,Leverage (neg),0.0097,0.845975,False
+5-LOX,RF Variance (neg),0.0013,0.979434,False
+COX-2,Max Tanimoto (Morgan),0.05,0.516341,False
+COX-2,Mean k-NN Tan (k=5),0.0591,0.442554,False
+COX-2,Leverage (neg),0.0027,0.971999,False
+COX-2,RF Variance (neg),0.1566,0.040838,True
